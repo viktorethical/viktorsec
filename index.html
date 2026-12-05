@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Viktor's personal cybersecurity and networking learning portfolio">
+<meta name="theme-color" content="#080b10"><title>Viktor — Cybersecurity</title>
+<style>
+:root{--bg:#080b10;--panel:#101720;--line:#24313d;--text:#edf3f7;--muted:#9aa9b5;--green:#64e6b2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 4%,#123027 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
+.wrap{width:min(1100px,90%);margin:auto}header{position:sticky;top:0;background:#080b10ed;border-bottom:1px solid #ffffff15;backdrop-filter:blur(12px);z-index:3}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:850;letter-spacing:.14em}.logo b,h1 span{color:var(--green)}
+.links{display:flex;gap:24px;color:var(--muted);font-size:13px}.links a:hover{color:var(--green)}a{color:inherit;text-decoration:none}
+.hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding:75px 0}
+.kicker,.eyebrow,.num{font:650 11px ui-monospace,monospace;letter-spacing:.16em;color:var(--green);text-transform:uppercase}
+h1{font-size:clamp(54px,8vw,88px);line-height:.98;letter-spacing:-.07em;margin:20px 0}
+.lead{font-size:19px;color:#c5d1d8;line-height:1.7}.muted{color:var(--muted);line-height:1.85}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 18px;border:1px solid var(--line);border-radius:7px;font-size:13px;font-weight:700}.btn.primary{background:var(--green);border-color:var(--green);color:#06120d}
+.terminal,.card{border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#111b22,#0b1016)}
+.termhead{padding:14px 17px;border-bottom:1px solid var(--line);font:11px ui-monospace,monospace;color:#91a1ab}.term{padding:24px;font:12px/2 ui-monospace,monospace;color:#c5d2d8}.prompt{color:var(--green)}
+section{padding:75px 0;border-top:1px solid #ffffff15}.eyebrow{margin-bottom:12px}h2{font-size:clamp(31px,5vw,46px);letter-spacing:-.04em;margin:10px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.card{padding:24px}.card h3{margin:16px 0 9px}.card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.tag{padding:9px 12px;border:1px solid var(--line);border-radius:5px;background:#0d141b;color:#cbd6dd;font:11px ui-monospace,monospace}
+.notice{border-left:2px solid var(--green);padding:4px 0 4px 17px;margin-top:25px;color:var(--muted);font-size:13px;line-height:1.8}
+.contact{padding:30px;border:1px solid #285542;border-radius:10px;background:radial-gradient(ellipse at 90% 0%,#15372b,transparent 55%),#0e1718}
+footer{padding:28px 0;color:#778792;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:65px 0}.grid{grid-template-columns:1fr}}@media(max-width:480px){.links{gap:12px;font-size:11px}.lead{font-size:16px}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="logo" href="#home">VIKTOR<b>.</b></a><div class="links"><a href="#about">About</a><a href="#focus">Focus</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></div></nav></div></header>
+<main class="wrap">
+<div class="hero" id="home">
+<div><div class="kicker">Personal page / Cybersecurity &amp; networking</div>
+<h1>Curious by<br>nature.<br><span>Security</span><br>focused.</h1>
+<p class="lead">Hi, I'm Viktor — exploring cybersecurity, ethical hacking, network technologies, and web security.</p>
+<p class="muted">This is my space to share what I'm learning, document projects, and connect with people who want to build safer digital systems.</p>
+<div class="buttons"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#focus">Explore my interests ↓</a></div></div>
+<div class="terminal"><div class="termhead">● ● ● &nbsp; viktor@cyberlab:~</div><div class="term">
+<div><span class="prompt">$</span> whoami</div><div>Viktor</div><br>
+<div><span class="prompt">$</span> cat interests.txt</div><div>Ethical hacking</div><div>Network security</div><div>Web vulnerability research</div><div>Linux &amp; open-source tools</div><br>
+<div><span class="prompt">$</span> echo $MINDSET</div><div style="color:var(--green)">Learn. Practice. Protect.</div>
+</div></div></div>
+<section id="about"><div class="eyebrow">01 / About me</div><h2>Learning how to make the internet safer.</h2>
+<p class="muted">I'm Viktor, and I'm interested in understanding how networks, websites, and digital services work — including how security weaknesses are identified and reduced. I use this page as a personal learning portfolio and a place to share knowledge as my skills develop.</p>
+<div class="notice">My approach is responsible and permission-based: security testing belongs on systems I own, approved training labs, or systems where the owner has explicitly authorized the work.</div></section>
+<section id="focus"><div class="eyebrow">02 / Areas of interest</div><h2>What I'm focused on.</h2><p class="muted">Topics I enjoy studying, practicing, and explaining in a clear, practical way.</p>
+<div class="grid">
+<article class="card"><div class="num">01 — WEB SECURITY</div><h3>Website security</h3><p>Learning about common web vulnerabilities, secure configuration, HTTP, authentication, and ways developers can strengthen their websites.</p></article>
+<article class="card"><div class="num">02 — NETWORKING</div><h3>Networks &amp; infrastructure</h3><p>Exploring TCP/IP, DNS, ports, network traffic, monitoring, troubleshooting, and practical network defense.</p></article>
+<article class="card"><div class="num">03 — ETHICAL HACKING</div><h3>Security testing</h3><p>Studying ethical hacking in controlled labs, learning how vulnerabilities are assessed, documented, and responsibly reported.</p></article>
+</div></section>
+<section id="toolkit"><div class="eyebrow">03 / Learning toolkit</div><h2>Tools &amp; technologies.</h2><p class="muted">Tools I'm exploring for education, analysis, development, and authorized security testing.</p>
+<div class="tags"><span class="tag">Kali Linux</span><span class="tag">Wireshark</span><span class="tag">Nmap</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">Gobuster</span><span class="tag">Nikto</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Linux</span><span class="tag">TCP/IP</span><span class="tag">HTTP / HTTPS</span></div>
+<div class="notice">This portfolio reflects my learning interests, not a claim of professional certification or a guarantee of security results. Any real-world assessment must have clear written authorization and an agreed scope.</div></section>
+<section id="contact"><div class="contact"><div class="eyebrow">04 / Contact</div><h2>Let's connect.</h2><p class="muted">Want to talk about cybersecurity, networking, web security, learning resources, or a potential collaboration? Reach out on Discord.</p><p><strong>Discord:</strong> <span style="color:var(--green)">chad.org</span></p><a class="btn primary" href="https://discord.com/" target="_blank" rel="noopener">Open Discord ↗</a></div></section>
+</main><footer class="wrap"><span>© 2026 Viktor. Personal cybersecurity learning portfolio.</span><span>LEARN · PRACTICE · PROTECT</span></footer>
+</body></html>
